@@ -1,6 +1,6 @@
 # Hi, I'm Rimi Vishwakarma!
 
-B.Tech CSE Student | VIT Bhopal University  
+B.Tech CSE Core | VIT Bhopal University  
 First Year  
 
 ---
